@@ -1,0 +1,6 @@
+.DS_Store
+.pio/
+sim/shots/
+sim/console_headless
+sim/console
+__pycache__/
