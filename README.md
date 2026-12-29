@@ -4,9 +4,13 @@ A handheld console I built, with six two-player games and wireless play.
 
 [![ESP32 Arcade front page](docs/screens/cover.webp)](https://harris-py.github.io/projects/esp32-arcade.html)
 
+![The finished console in my hand, showing the game menu](docs/screens/console.webp)
+
+*The real console.*
+
 <p align="center"><img src="docs/screens/gameplay.gif" width="480" alt="Short clips of all six games"></p>
 
-*Recorded from the console's own code running on a computer.*
+*Gameplay, recorded from the console's own code running on a computer.*
 
 **Games:** Pong Deluxe, Tank Duel, Light Cycles, Sumo Arena, Block Breaker and Gem Rush.
 
